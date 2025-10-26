@@ -1,0 +1,455 @@
+/*
+ * Fichier de style principal pour l'application bancaire.
+ * Contient les styles de base, les utilitaires et les animations.
+ */
+
+/* Variables CSS pour les couleurs de base */
+:root {
+    --primary-color: #0056b3; /* Bleu foncé pour les éléments principaux */
+    --secondary-color: #6c757d; /* Gris pour les éléments secondaires */
+    --success-color: #28a745; /* Vert pour les succès */
+    --danger-color: #dc3545; /* Rouge pour les erreurs */
+    --warning-color: #ffc107; /* Jaune pour les avertissements */
+    --info-color: #17a2b8; /* Cyan pour les informations */
+    --light-bg: #f8f9fa; /* Arrière-plan clair */
+    --dark-bg: #343a40; /* Arrière-plan foncé */
+    --text-color: #212529; /* Couleur de texte par défaut */
+    --border-color: #dee2e6; /* Couleur de bordure */
+  }
+  
+  /* Styles généraux du corps de la page */
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Police moderne */
+    background-color: var(--light-bg); /* Arrière-plan clair */
+    color: var(--text-color); /* Couleur de texte par défaut */
+    line-height: 1.6; /* Hauteur de ligne pour la lisibilité */
+  }
+  
+  /* Conteneur principal de l'application */
+  .app-container {
+    display: flex; /* Utilise flexbox pour la mise en page */
+    min-height: 100vh; /* Hauteur minimale de la vue */
+    flex-direction: column; /* Disposition en colonne */
+  }
+  
+  /* Styles de la barre de navigation */
+  .navbar {
+    background-color: #fff; /* Fond blanc */
+    border-bottom: 1px solid var(--border-color); /* Bordure inférieure */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Ombre légère */
+    padding: 1rem 2rem; /* Espacement interne */
+  }
+  
+  .navbar-brand {
+    font-weight: 700; /* Gras pour le logo */
+    color: var(--primary-color) !important; /* Couleur primaire */
+    font-size: 1.5rem; /* Taille de police */
+    display: flex; /* Alignement des éléments */
+    align-items: center; /* Centrage vertical */
+  }
+  
+  .navbar-brand img {
+    height: 40px; /* Hauteur du logo */
+    margin-right: 10px; /* Marge à droite du logo */
+  }
+  
+  .navbar-nav .nav-link {
+    color: var(--text-color); /* Couleur des liens */
+    font-weight: 500; /* Poids de la police */
+    margin-right: 15px; /* Marge à droite */
+    transition: color 0.3s ease; /* Transition douce pour la couleur */
+  }
+ 
+  .navbar-nav .nav-link:hover {
+    color: var(--primary-color); /* Changement de couleur au survol */
+  }
+  
+  .navbar-nav .nav-link.active {
+    color: var(--primary-color); /* Couleur pour le lien actif */
+    border-bottom: 2px solid var(--primary-color); /* Bordure inférieure pour l'actif */
+    padding-bottom: 5px; /* Espacement sous la bordure */
+  }
+  
+  /* Styles du pied de page */
+  .footer {
+    background-color: var(--dark-bg); /* Fond foncé */
+    color: #fff; /* Texte blanc */
+    padding: 2rem 0; /* Espacement interne */
+    text-align: center; /* Texte centré */
+    margin-top: auto; /* Pousse le pied de page vers le bas */
+  }
+  
+  .footer p {
+    margin-bottom: 0.5rem; /* Marge inférieure */
+  }
+  
+  .footer a {
+    color: #fff; /* Couleur des liens */
+    text-decoration: none; /* Pas de soulignement */
+    transition: color 0.3s ease; /* Transition douce */
+  }
+  
+  .footer a:hover {
+    color: var(--primary-color); /* Changement de couleur au survol */
+  }
+  
+  /* Styles des cartes de formulaire et de dashboard */
+  .card.form-card {
+    border-radius: 0.75rem; /* Rayon de bordure arrondi */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08); /* Ombre plus prononcée */
+    margin-bottom: 2rem; /* Marge inférieure */
+    overflow: hidden; /* Cache le contenu qui dépasse */
+    animation: fadeIn 0.5s ease-out forwards; /* Animation d'apparition */
+    opacity: 0; /* Initialement invisible pour l'animation */
+  }
+  
+  .card-header {
+    background-color: var(--primary-color); /* Fond de l'en-tête */
+    color: #fff; /* Texte blanc */
+    padding: 1.5rem; /* Espacement interne */
+    border-bottom: none; /* Pas de bordure inférieure */
+    font-size: 1.25rem; /* Taille de police */
+    font-weight: 600; /* Poids de la police */
+    display: flex; /* Utilise flexbox */
+    align-items: center; /* Centrage vertical */
+  }
+  
+  .card-header h2,
+  .card-header h4 {
+    color: #fff; /* Texte blanc */
+    margin-bottom: 0; /* Pas de marge inférieure */
+  }
+  
+  .card-body {
+    padding: 2rem; /* Espacement interne */
+  }
+  
+  /* Styles des sections de formulaire */
+  .form-section {
+    background-color: #fefefe; /* Fond légèrement plus clair */
+    border: 1px solid var(--border-color); /* Bordure */
+    border-radius: 0.5rem; /* Rayon de bordure */
+    padding: 1.5rem; /* Espacement interne */
+    margin-bottom: 2rem; /* Marge inférieure */
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.03); /* Ombre interne légère */
+  }
+  
+  .form-section h4 {
+    color: var(--primary-color); /* Couleur primaire pour les titres de section */
+    margin-bottom: 1.5rem; /* Marge inférieure */
+    padding-bottom: 0.5rem; /* Espacement sous le titre */
+    border-bottom: 1px dashed var(--border-color); /* Bordure inférieure en pointillés */
+    display: flex; /* Alignement des éléments */
+    align-items: center; /* Centrage vertical */
+  }
+  
+  /* Styles des groupes de formulaire */
+  .form-group {
+    margin-bottom: 1.5rem; /* Marge inférieure */
+  }
+  
+  .form-label {
+    font-weight: 600; /* Gras pour les labels */
+    color: var(--text-color); /* Couleur de texte */
+    margin-bottom: 0.5rem; /* Marge inférieure */
+  }
+  
+  .form-control,
+  .form-select {
+    border-radius: 0.3rem; /* Rayon de bordure */
+    border: 1px solid var(--border-color); /* Bordure */
+    padding: 0.75rem 1rem; /* Espacement interne */
+    font-size: 1rem; /* Taille de police */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Transitions douces */
+  }
+  
+  .form-control:focus,
+  .form-select:focus {
+    border-color: var(--primary-color); /* Couleur de bordure au focus */
+    box-shadow: 0 0 0 0.25rem rgba(0, 86, 179, 0.25); /* Ombre au focus */
+    outline: none; /* Supprime l'outline par défaut */
+  }
+  
+  /* Styles pour les champs invalides */
+  .form-control.is-invalid,
+  .form-select.is-invalid,
+  .form-check-input.is-invalid {
+    border-color: var(--danger-color); /* Bordure rouge */
+    padding-right: calc(1.5em + 0.75rem); /* Espace pour l'icône d'erreur */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e"); /* Icône d'erreur */
+    background-repeat: no-repeat; /* Pas de répétition */
+    background-position: right calc(0.375em + 0.1875rem) center; /* Position de l'icône */
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem); /* Taille de l'icône */
+  }
+  
+  .form-control.is-invalid:focus,
+  .form-select.is-invalid:focus {
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25); /* Ombre rouge au focus */
+  }
+  
+  .invalid-feedback {
+    color: var(--danger-color); /* Couleur du texte d'erreur */
+    font-size: 0.875rem; /* Taille de police */
+    margin-top: 0.25rem; /* Marge supérieure */
+    display: none; /* Caché par défaut, affiché par JS */
+  }
+  
+  /* Styles pour les champs valides */
+  .form-control.is-valid,
+  .form-select.is-valid,
+  .form-check-input.is-valid {
+    border-color: var(--success-color); /* Bordure verte */
+    padding-right: calc(1.5em + 0.75rem); /* Espace pour l'icône de succès */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2328a745' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.4.47-.9.6-1.5.6-.6 0-1.1-.2-1.5-.6z'/%3e%3c/svg%3e"); /* Icône de succès */
+    background-repeat: no-repeat; /* Pas de répétition */
+    background-position: right calc(0.375em + 0.1875rem) center; /* Position de l'icône */
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem); /* Taille de l'icône */
+  }
+  
+  .form-control.is-valid:focus,
+  .form-select.is-valid:focus {
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25); /* Ombre verte au focus */
+  }
+  
+  /* Styles des boutons */
+  .btn {
+    border-radius: 0.3rem; /* Rayon de bordure */
+    padding: 0.75rem 1.5rem; /* Espacement interne */
+    font-weight: 600; /* Gras */
+    transition: all 0.3s ease; /* Transitions douces */
+    display: inline-flex; /* Alignement des icônes */
+    align-items: center; /* Centrage vertical */
+    justify-content: center; /* Centrage horizontal */
+  }
+  
+  .btn i {
+    margin-right: 0.5rem; /* Marge à droite de l'icône */
+  }
+  
+  .btn-primary {
+    background-color: var(--primary-color); /* Couleur primaire */
+    border-color: var(--primary-color); /* Couleur de bordure */
+    color: #fff; /* Texte blanc */
+  }
+  
+  .btn-primary:hover {
+    background-color: #004494; /* Couleur plus foncée au survol */
+    border-color: #004494; /* Couleur de bordure plus foncée */
+  }
+  
+  .btn-success {
+    background-color: var(--success-color); /* Couleur succès */
+    border-color: var(--success-color); /* Couleur de bordure */
+    color: #fff; /* Texte blanc */
+  }
+  
+  .btn-success:hover {
+    background-color: #218838; /* Couleur plus foncée au survol */
+    border-color: #218838; /* Couleur de bordure plus foncée */
+  }
+  
+  .btn-outline-primary {
+    color: var(--primary-color); /* Couleur primaire pour le texte */
+    border-color: var(--primary-color); /* Couleur primaire pour la bordure */
+    background-color: transparent; /* Fond transparent */
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: var(--primary-color); /* Fond primaire au survol */
+    color: #fff; /* Texte blanc au survol */
+  }
+  
+  /* Styles pour les badges */
+  .badge {
+    font-size: 0.75em; /* Taille de police réduite */
+    padding: 0.3em 0.6em; /* Espacement interne */
+    border-radius: 0.25rem; /* Rayon de bordure */
+    vertical-align: middle; /* Alignement vertical */
+  }
+  
+  .badge.bg-info {
+    background-color: var(--info-color) !important; /* Couleur info */
+    color: #fff; /* Texte blanc */
+  }
+  
+  .badge.bg-success {
+    background-color: var(--success-color) !important; /* Couleur succès */
+    color: #fff; /* Texte blanc */
+  }
+  
+  .badge.bg-danger {
+    background-color: var(--danger-color) !important; /* Couleur danger */
+    color: #fff; /* Texte blanc */
+  }
+  
+  .badge.bg-warning {
+    background-color: var(--warning-color) !important; /* Couleur avertissement */
+    color: #212529; /* Texte foncé */
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0; /* Commence invisible */
+      transform: translateY(20px); /* Déplace de 20px vers le bas */
+    }
+    to {
+      opacity: 1; /* Devient visible */
+      transform: translateY(0); /* Revient à la position normale */
+    }
+  }
+  
+  /* Utilitaires */
+  .text-primary {
+    color: var(--primary-color) !important;
+  }
+  .text-success {
+    color: var(--success-color) !important;
+  }
+  .text-warning {
+    color: var(--warning-color) !important;
+  }
+  .text-info {
+    color: var(--info-color) !important;
+  }
+  .text-muted {
+    color: var(--secondary-color) !important;
+  }
+  
+  .bg-primary {
+    background-color: var(--primary-color) !important;
+  }
+  .bg-success {
+    background-color: var(--success-color) !important;
+  }
+  .bg-warning {
+    background-color: var(--warning-color) !important;
+  }
+  .bg-info {
+    background-color: var(--info-color) !important;
+  }
+  .bg-light {
+    background-color: var(--light-bg) !important;
+  }
+  
+  .bg-primary.bg-opacity-10 {
+    background-color: rgba(0, 86, 179, 0.1) !important;
+  }
+  .bg-success.bg-opacity-10 {
+    background-color: rgba(40, 167, 69, 0.1) !important;
+  }
+  .bg-warning.bg-opacity-10 {
+    background-color: rgba(255, 193, 7, 0.1) !important;
+  }
+  .bg-info.bg-opacity-10 {
+    background-color: rgba(23, 162, 184, 0.1) !important;
+  }
+  
+  .rounded-circle {
+    border-radius: 50% !important;
+  }
+  .p-3 {
+    padding: 1rem !important;
+  }
+  .p-2 {
+    padding: 0.5rem !important;
+  }
+  .me-2 {
+    margin-right: 0.5rem !important;
+  }
+  .ms-1 {
+    margin-left: 0.25rem !important;
+  }
+  .mb-3 {
+    margin-bottom: 1rem !important;
+  }
+  .mb-1 {
+    margin-bottom: 0.25rem !important;
+  }
+  .mb-0 {
+    margin-bottom: 0 !important;
+  }
+  .mt-3 {
+    margin-top: 1rem !important;
+  }
+  .mt-4 {
+    margin-top: 1.5rem !important;
+  }
+  .py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+  .py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+  .px-4 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+  .g-4 {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+  }
+  
+  .d-flex {
+    display: flex !important;
+  }
+  .justify-content-between {
+    justify-content: space-between !important;
+  }
+  .justify-content-center {
+    justify-content: center !important;
+  }
+  .align-items-center {
+    align-items: center !important;
+  }
+  .text-center {
+    text-align: center !important;
+  }
+  .text-end {
+    text-align: right !important;
+  }
+  .d-block {
+    display: block !important;
+  }
+  .input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    width: 100%;
+  }
+  .input-group > .form-control {
+    flex: 1 1 auto;
+    width: 1%;
+    min-width: 0;
+  }
+  .input-group > .btn {
+    position: relative;
+    z-index: 2;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .navbar-brand {
+      font-size: 1.2rem; /* Taille de police plus petite sur mobile */
+    }
+    .navbar-brand img {
+      height: 30px; /* Hauteur du logo plus petite sur mobile */
+    }
+    .navbar-nav {
+      text-align: center; /* Centrer les liens de navigation sur mobile */
+    }
+    .navbar-nav .nav-link {
+      margin-right: 0; /* Pas de marge à droite sur mobile */
+      margin-bottom: 10px; /* Marge inférieure pour les liens */
+    }
+    .card-body {
+      padding: 1.5rem; /* Espacement interne réduit sur mobile */
+    }
+    .form-section {
+      padding: 1rem; /* Espacement interne réduit sur mobile */
+    }
+  }
+  

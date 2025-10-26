@@ -1,0 +1,306 @@
+/* BTL Bank Theme CSS */
+:root {
+    --btl-primary: #023f2d;
+    --btl-hover: #e62c36;
+    --btl-light: #f8f9fa;
+    --btl-dark: #343a40;
+    --btl-success: #023f2d;
+    --btl-danger: #e62c36;
+}
+
+/* Page Title and Headers */
+.text-primary {
+    color: var(--btl-primary) !important;
+}
+
+.display-5 {
+    color: var(--btl-primary) !important;   
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--btl-primary) !important;
+    border-color: var(--btl-primary) !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--btl-hover) !important;
+    border-color: var(--btl-hover) !important;
+    color: white !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(2, 63, 45, 0.3);
+}
+
+.btn-success {
+    background-color: var(--btl-primary) !important;
+    border-color: var(--btl-primary) !important;
+    color: white !important;
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+    background-color: var(--btl-hover) !important;
+    border-color: var(--btl-hover) !important;
+    color: white !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(2, 63, 45, 0.3);
+}
+
+.btn-outline-primary {
+    color: var(--btl-primary) !important;
+    border-color: var(--btl-primary) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+    background-color: var(--btl-hover) !important;
+    border-color: var(--btl-hover) !important;
+    color: white !important;
+    transform: scale(1.05);
+}
+
+.btn-outline-success {
+    color: var(--btl-primary) !important;
+    border-color: var(--btl-primary) !important;
+}
+
+.btn-outline-success:hover,
+.btn-outline-success:focus,
+.btn-outline-success:active {
+    background-color: var(--btl-hover) !important;
+    border-color: var(--btl-hover) !important;
+    color: white !important;
+    transform: scale(1.05);
+}
+
+/* Card Styling */
+.form-card {
+    border: 1px solid var(--btl-primary) !important;
+    box-shadow: 0 4px 12px rgba(2, 63, 45, 0.1) !important;
+}
+
+.card-header {
+    background-color: var(--btl-primary) !important;
+    border-bottom: 1px solid var(--btl-primary) !important;
+    color: white !important;
+}
+
+.card-header h4 {
+    color: white !important;
+}
+
+/* Navigation */
+a.nav-link {
+    color: var(--btl-primary) !important;
+    text-decoration: none;
+    font-size: 1.1rem; /* Plus grand */
+    padding: 0.75rem 1rem; /* Plus de padding */
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+a.nav-link:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+    background-color: rgba(230, 44, 54, 0.1);
+    transform: translateX(5px);
+}
+
+/* Table Styling */
+.table-primary {
+    background-color: var(--btl-primary) !important;
+    color: white !important;
+}
+
+.table-primary th {
+    background-color: var(--btl-primary) !important;
+    color: white !important;
+    border-color: var(--btl-primary) !important;
+}
+
+.table-success {
+    background-color: var(--btl-primary) !important;
+    color: white !important;
+}
+
+.table-success th {
+    background-color: var(--btl-primary) !important;
+    color: white !important;
+    border-color: var(--btl-primary) !important;
+}
+
+/* Table Hover Effects */
+.table-hover tbody tr:hover {
+    background-color: rgba(2, 63, 45, 0.05) !important;
+    cursor: pointer;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(2, 63, 45, 0.02) !important;
+}
+
+/* Links and Icons */
+a {
+    color: var(--btl-primary) !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+}
+
+.fas, .fa {
+    color: inherit;
+}
+
+/* Alert Styling */
+.alert-info {
+    background-color: rgba(2, 63, 45, 0.1) !important;
+    border-color: var(--btl-primary) !important;
+    color: var(--btl-primary) !important;
+}
+
+/* Empty State Icons */
+.fa-exchange-alt {
+    color: var(--btl-primary) !important;
+}
+
+.text-muted {
+    color: rgba(2, 63, 45, 0.7) !important;
+}
+
+/* Responsive Table */
+.table-responsive {
+    border: 1px solid rgba(2, 63, 45, 0.1);
+    border-radius: 8px;
+}
+
+/* Button Animations */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(2, 63, 45, 0.2);
+}
+
+/* Card Animations */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(2, 63, 45, 0.15) !important;
+}
+
+/* Form Elements */
+.form-control {
+    border-color: var(--btl-primary) !important;
+}
+
+.form-control:focus {
+    border-color: var(--btl-hover) !important;
+    box-shadow: 0 0 0 0.2rem rgba(2, 63, 45, 0.25) !important;
+}
+
+/* Badge Styling */
+.badge-primary {
+    background-color: var(--btl-primary) !important;
+}
+
+.badge-success {
+    background-color: var(--btl-primary) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--btl-primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--btl-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .btn {
+        font-size: 0.875rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .display-5 {
+        font-size: 1.5rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    position: relative;
+    overflow: hidden;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(2, 63, 45, 0.1), transparent);
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* Print Styles */
+@media print {
+    .btn, .nav-tabs {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid var(--btl-primary) !important;
+        box-shadow: none !important;
+    }
+    
+    .table th {
+        background-color: var(--btl-primary) !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

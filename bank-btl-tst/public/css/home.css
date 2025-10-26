@@ -1,0 +1,620 @@
+/* BTL Dashboard Styles - Version Améliorée */
+:root {
+    --btl-primary: #023f2d;
+    --btl-secondary: #023f2d;
+    --btl-accent: #e62c36;
+    --btl-warning: #d97706;
+    --btl-info: #0891b2;
+    --btl-dark: #1f2937;
+    --btl-light: #f8fafc;
+    --btl-gradient: linear-gradient(135deg, #023f2d 0%, #023f2d 100%);
+    --btl-hover: #e62c36;
+}
+
+/* Container Principal */
+.dashboard-container {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    min-height: 100vh;
+       
+    padding: 2.5rem 0; /* Plus d'espace */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Bloc stat principal - Plus grand */
+.stat-change {
+    font-size: 36px; /* Plus grand */
+    font-weight: bold;
+    width: 95%; /* Plus large */
+    max-width: 1000px; /* Limite plus large */
+    padding: 2.5rem; /* Plus de padding */
+    background-color: #ffffff;
+    border-radius: 16px; /* Plus arrondi */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12); /* Ombre plus forte */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; /* Plus d'espace */
+    transition: all 0.4s ease; /* Animation plus fluide */
+    border: 2px solid transparent;
+}
+
+.stat-change:hover {
+    transform: translateY(-8px) scale(1.02); /* Effet plus prononcé */
+    box-shadow: 0 15px 40px rgba(230, 44, 54, 0.2);
+    border-color: var(--btl-hover);
+}
+
+/* Icône plus grande */
+.stat-change i {
+    font-size: 42px; /* Plus grande */
+    transition: all 0.3s ease;
+}
+
+.stat-change:hover i {
+    transform: scale(1.1);
+    color: var(--btl-hover);
+}
+
+  
+/* Navigation */
+a.nav-link , .btn-link
+  {
+    color: var(--btl-primary) !important;
+    text-decoration: none;
+    font-size: 1.1rem; /* Plus grand */
+    padding: 0.75rem 1rem; /* Plus de padding */
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+a.nav-link:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+    background-color: rgba(230, 44, 54, 0.1);
+    transform: translateX(5px);
+}
+.btn-link:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+    background-color: rgba(230, 44, 54, 0.1);
+    transform: translateX(5px);
+}
+
+
+/* Header Dashboard - Plus grand */
+.dashboard-header {
+    background: var(--btl-gradient);
+    border-radius: 24px; /* Plus arrondi */
+    padding: 3rem; /* Plus de padding */
+    margin-bottom: 2.5rem;
+    color: white;
+    position: relative;
+    overflow: hidden;
+     width: 100%;
+    transition: all 0.3s ease;
+}
+
+.dashboard-header:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(2, 63, 45, 0.3);
+}
+
+.dashboard-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 350px; /* Plus grand */
+    height: 350px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+    transition: all 0.3s ease;
+}
+
+.dashboard-header:hover::before {
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.dashboard-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 250px; /* Plus grand */
+    height: 250px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.dashboard-title {
+    font-size: 3rem; /* Plus grand */
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.dashboard-header:hover .dashboard-title {
+    transform: scale(1.02);
+}
+
+.dashboard-subtitle {
+    font-size: 1.3rem; /* Plus grand */
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+.update-time {
+    font-size: 1rem; /* Plus grand */
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+/* Cartes Statistiques - Plus grandes */
+.stat-card {
+    background: white;
+    border-radius: 20px; /* Plus arrondi */
+    padding: 2rem; /* Plus de padding */
+    transition: all 0.4s ease;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    transform-origin: center;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px; /* Plus épais */
+    background: var(--card-gradient);
+    border-radius: 20px 20px 0 0;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px) scale(1.03); /* Effet plus fort */
+    border-color: var(--btl-hover);
+    box-shadow: 0 15px 40px rgba(230, 44, 54, 0.2);
+}
+
+.stat-card:hover::before {
+    height: 8px;
+}
+
+.stat-card.primary::before { --card-gradient: linear-gradient(90deg, var(--btl-primary), #023f2d); }
+.stat-card.success::before { --card-gradient: linear-gradient(90deg, var(--btl-primary), #023f2d); }
+.stat-card.warning::before { --card-gradient: linear-gradient(90deg, var(--btl-warning), #f59e0b); }
+.stat-card.info::before { --card-gradient: linear-gradient(90deg, var(--btl-info), #06b6d4); }
+
+/* Icône stat plus grande */
+.stat-icon {
+    width: 75px; /* Plus grande */
+    height: 75px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--icon-bg), var(--icon-bg-light));
+    transition: all 0.4s ease;
+    font-size: 2rem; /* Plus grande icône */
+}
+
+.stat-icon.primary { --icon-bg: rgba(2, 63, 45, 0.1); --icon-bg-light: rgba(2, 63, 45, 0.05); }
+.stat-icon.success { --icon-bg: rgba(2, 63, 45, 0.1); --icon-bg-light: rgba(2, 63, 45, 0.05); }
+.stat-icon.warning { --icon-bg: rgba(217, 119, 6, 0.1); --icon-bg-light: rgba(245, 158, 11, 0.05); }
+.stat-icon.info { --icon-bg: rgba(8, 145, 178, 0.1); --icon-bg-light: rgba(6, 182, 212, 0.05); }
+
+.stat-card:hover .stat-icon {
+    background: linear-gradient(135deg, rgba(230, 44, 54, 0.1), rgba(230, 44, 54, 0.05));
+    color: var(--btl-hover);
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Numéros stat plus grands */
+.stat-number {
+    font-size: 3.2rem; /* Beaucoup plus grand */
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--btl-dark);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover .stat-number {
+    color: var(--btl-hover);
+    transform: scale(1.05);
+}
+
+.stat-label {
+    font-size: 1.1rem; /* Plus grand */
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+
+.stat-change {
+    font-size: 1rem; /* Plus grand */
+    font-weight: 600;
+    color: var(--btl-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover .stat-change {
+    color: var(--btl-hover);
+    transform: translateX(5px);
+}
+
+/* Cartes Actions - Plus grandes */
+.action-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem; /* Plus de padding */
+    transition: all 0.4s ease;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.action-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    border-color: var(--btl-hover);
+    box-shadow: 0 15px 35px rgba(230, 44, 54, 0.2);
+}
+
+.action-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 120px; /* Plus grand */
+    height: 120px;
+    background: var(--action-gradient);
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+    opacity: 0.1;
+    transition: all 0.3s ease;
+}
+
+.action-card:hover::before {
+    background: radial-gradient(circle, var(--btl-hover), transparent);
+    width: 150px;
+    height: 150px;
+    opacity: 0.15;
+}
+
+.action-card.primary::before { --action-gradient: radial-gradient(circle, var(--btl-primary), transparent); }
+.action-card.success::before { --action-gradient: radial-gradient(circle, var(--btl-primary), transparent); }
+
+.action-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Icône action plus grande */
+.action-icon {
+    width: 65px; /* Plus grande */
+    height: 65px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.5rem;
+    background: linear-gradient(135deg, var(--icon-bg), var(--icon-bg-light));
+    transition: all 0.4s ease;
+    font-size: 1.8rem;
+}
+
+.action-card:hover .action-icon {
+    background: linear-gradient(135deg, rgba(230, 44, 54, 0.1), rgba(230, 44, 54, 0.05));
+    color: var(--btl-hover);
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.action-title {
+    font-size: 1.4rem; /* Plus grand */
+    font-weight: 600;
+    color: var(--btl-dark);
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.action-card:hover .action-title {
+    color: var(--btl-hover);
+    transform: translateX(5px);
+}
+
+.action-subtitle {
+    font-size: 1rem; /* Plus grand */
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+.action-description {
+    color: #64748b;
+    font-size: 1.05rem; /* Plus grand */
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+/* Boutons Modernes - Plus grands */
+.btn-modern {
+    border-radius: 14px;
+    padding: 1rem 2rem; /* Plus de padding */
+    font-weight: 600;
+    font-size: 1.1rem; /* Plus grand */
+    transition: all 0.4s ease;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    background: var(--btl-primary);
+    color: white;
+    cursor: pointer;
+}
+
+.btn-modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn-modern:hover::before { 
+    left: 100%; 
+}
+
+.btn-modern:hover {
+    transform: translateY(-4px) scale(1.05);
+    background: var(--btl-hover);
+    box-shadow: 0 12px 35px rgba(230, 44, 54, 0.4);
+}
+
+/* Transactions Récentes - Plus grandes */
+.recent-transactions {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.recent-transactions:hover {
+    border-color: var(--btl-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(230, 44, 54, 0.15);
+}
+
+.recent-transactions-header {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 2rem; /* Plus de padding */
+    border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+}
+
+.recent-transactions-body {
+    padding: 2rem;
+}
+
+.transaction-item {
+    padding: 1.5rem; /* Plus de padding */
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    background: #f8fafc;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: all 0.4s ease;
+}
+
+.transaction-item:hover {
+    background: white;
+    border-color: var(--btl-hover);
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 8px 25px rgba(230, 44, 54, 0.15);
+}
+
+.transaction-item:last-child { margin-bottom: 0; }
+
+.transaction-name {
+    font-weight: 600;
+    font-size: 1.1rem; /* Plus grand */
+    color: var(--btl-dark);
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.transaction-item:hover .transaction-name {
+    color: var(--btl-hover);
+    transform: translateX(5px);
+}
+
+.transaction-details {
+    font-size: 1rem; /* Plus grand */
+    color: #64748b;
+    margin-bottom: 0.75rem;
+}
+
+.transaction-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.transaction-date {
+    font-size: 0.95rem; /* Plus grand */
+    color: #94a3b8;
+}
+
+/* Statistiques Devises - Plus grandes */
+.currency-stat {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem; /* Plus de padding */
+    text-align: center;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.currency-stat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px; /* Plus épais */
+    background: var(--btl-gradient);
+    border-radius: 16px 16px 0 0;
+    transition: all 0.3s ease;
+}
+
+.currency-stat:hover {
+    transform: translateY(-5px) scale(1.03);
+    border-color: var(--btl-hover);
+    box-shadow: 0 12px 35px rgba(230, 44, 54, 0.2);
+}
+
+.currency-stat:hover::before {
+    background: linear-gradient(135deg, var(--btl-hover) 0%, var(--btl-hover) 100%);
+    height: 6px;
+}
+
+.currency-code {
+    font-size: 1.8rem; /* Plus grand */
+    font-weight: 700;
+    color: var(--btl-primary);
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.currency-stat:hover .currency-code {
+    color: var(--btl-hover);
+    transform: scale(1.1);
+}
+
+.currency-transactions {
+    font-size: 1.1rem; /* Plus grand */
+    color: var(--btl-dark);
+    margin-bottom: 0.5rem;
+}
+
+.currency-volume {
+    font-size: 1rem; /* Plus grand */
+    color: #64748b;
+}
+
+/* États Vides - Plus grands */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem; /* Plus de padding */
+    color: #64748b;
+}
+
+.empty-state-icon {
+    font-size: 5rem; /* Plus grand */
+    margin-bottom: 1.5rem;
+    color: #cbd5e1;
+    transition: all 0.3s ease;
+}
+
+.empty-state:hover .empty-state-icon {
+    transform: scale(1.1);
+    color: var(--btl-hover);
+}
+
+.empty-state-title {
+    font-size: 1.8rem; /* Plus grand */
+    font-weight: 600;
+    color: var(--btl-dark);
+    margin-bottom: 0.75rem;
+}
+
+.empty-state-description {
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem; /* Plus grand */
+}
+
+/* Titres de Section - Plus grands */
+.section-title {
+    font-size: 1.8rem; /* Plus grand */
+    font-weight: 600;
+    color: var(--btl-dark);
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+    padding: 0.5rem 0;
+}
+
+.section-title:hover {
+    color: var(--btl-hover);
+    transform: translateX(5px);
+}
+
+.section-title i {
+    color: var(--btl-primary);
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.section-title:hover i {
+    color: var(--btl-hover);
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* Liens et éléments interactifs - Plus grands */
+a, .clickable {
+    color: var(--btl-primary);
+    transition: all 0.3s ease;
+    font-size: 1.05rem;
+}
+
+a:hover, .clickable:hover {
+    color: var(--btl-hover);
+    transform: translateX(3px);
+}
+
+/* Badges et indicateurs - Plus grands */
+.badge {
+    background: var(--btl-primary);
+    color: white;
+    padding: 0.5rem 1rem; /* Plus de padding */
+    border-radius: 25px;
+    font-size: 0.9rem; /* Plus grand */
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.badge:hover {
+    background: var(--btl-hover);
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(230, 44, 54, 0.3);
+}
+
+/* Responsive amélioré */
+@media (max-width: 768px) {
+    .dashboard-title { font-size: 2.5rem; }
+    .stat-number { font-size: 2.8rem; }
+    .dashboard-header { padding: 2rem; }
+    .action-card, .stat-card { padding: 1.5rem; }
+    .stat-icon { width: 65px; height: 65px; font-size: 1.7rem; }
+    .action-icon { width: 55px; height: 55px; font-size: 1.5rem; }
+    .section-title { font-size: 1.5rem; }
+}

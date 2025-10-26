@@ -1,0 +1,72 @@
+class AchatForm {
+    constructor() {
+        this.exchangeRates = {};
+        this.initializeElements();
+        this.attachEventListeners();
+        this.loadExchangeRates();
+    }
+
+    initializeElements() {
+        this.deviseSelect = document.getElementById('devise');
+        this.montantDevise = document.getElementById('montantDevise');
+        this.coursDeChange = document.getElementById('coursDeChange');
+        this.montantTnd = document.getElementById('montantTnd');
+        this.refreshBtn = document.getElementById('refreshRate');
+        this.rateStatus = document.getElementById('rateStatus');
+        this.rateInfo = document.getElementById('rateInfo');
+        this.form = document.getElementById('achatForm');
+    }
+
+    attachEventListeners() {
+        this.deviseSelect.addEventListener('change', () => this.updateExchangeRate());
+        this.montantDevise.addEventListener('input', () => this.calculateTND());
+        this.refreshBtn.addEventListener('click', () => this.refreshExchangeRates());
+        this.montantDevise.addEventListener('blur', () => this.validateAmount());
+        this.form.querySelector('#NumeroPiece').addEventListener('blur', () => this.validatePieceNumber());
+        this.form.querySelector('#dateNaiss').addEventListener('change', () => this.validateBirthDate());
+        this.form.querySelector('#dateDelivrance').addEventListener('change', () => this.validateDeliveryDate());
+        this.form.querySelector('#dateValidite').addEventListener('change', () => this.validateValidityDate());
+        this.form.addEventListener('submit', (e) => this.handleSubmit(e));
+    }
+
+    // Copier toutes les méthodes existantes ici...
+    async loadExchangeRates() {
+        // Code existant...
+    }
+
+    async refreshExchangeRates() {
+        // Code existant...
+    }
+
+    updateExchangeRate() {
+        // Code existant...
+    }
+
+    calculateTND() {
+        // Code existant...
+    }
+
+    validateAmount() {
+        // Code existant...
+    }
+
+    validatePieceNumber() {
+        // Code existant...
+    }
+
+    validateBirthDate() {
+        // Code existant...
+    }
+
+    validateDeliveryDate() {
+        // Code existant...
+    }
+
+    validateValidityDate() {
+        // Code existant...
+    }
+
+    handleSubmit(e) {
+        // Code existant...
+    }
+}

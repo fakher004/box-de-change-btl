@@ -1,0 +1,405 @@
+/* BTL Bank - Styles CSS Personnalisés */
+
+:root {
+    --btl-primary: #023f2d;
+    --btl-hover: #e62c36;
+    --btl-light: #f8f9fa;
+    --btl-dark: #012a1f;
+    --btl-success: #28a745;
+    --btl-warning: #ffc107;
+    --btl-danger: #dc3545;
+    --btl-info: #17a2b8;
+    --btl-gray: #6c757d;
+    --btl-border: #dee2e6;
+    --btl-shadow: rgba(2, 63, 45, 0.1);
+}
+
+/* Styles généraux */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+/* Navigation */
+a.nav-link {
+    color: var(--btl-primary) !important;
+    text-decoration: none;
+    font-size: 1.1rem; /* Plus grand */
+    padding: 0.75rem 1rem; /* Plus de padding */
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+a.nav-link:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+    background-color: rgba(230, 44, 54, 0.1);
+    transform: translateX(5px);
+}
+
+
+a {
+    color: var(--btl-primary) !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--btl-hover) !important;
+    text-decoration: none;
+}
+
+/* Cards et conteneurs */
+.form-card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--btl-primary), var(--btl-dark));
+    color: white;
+    padding: 1.5rem;
+    border-bottom: none;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* Sections du formulaire */
+.form-section {
+    background: #fafbfc;
+    border: 1px solid var(--btl-border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.form-section:hover {
+    box-shadow: 0 5px 15px rgba(2, 63, 45, 0.1);
+    transform: translateY(-2px);
+}
+
+.form-section h4 {
+    color: var(--btl-primary);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+    border-bottom: 2px solid var(--btl-primary);
+    padding-bottom: 0.5rem;
+}
+
+.form-section h4 i {
+    color: var(--btl-hover);
+}
+
+/* Groupes de formulaire */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--btl-primary);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* Inputs et selects */
+.form-control,
+.form-select {
+    border: 2px solid var(--btl-border);
+    border-radius: 8px;
+    padding: 0.75rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--btl-primary);
+    box-shadow: 0 0 0 0.2rem rgba(2, 63, 45, 0.25);
+    outline: none;
+}
+
+.form-control:hover,
+.form-select:hover {
+    border-color: var(--btl-hover);
+}
+
+/* Boutons */
+.btn {
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--btl-primary);
+    color: white;
+    border: 2px solid var(--btl-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--btl-hover);
+    border-color: var(--btl-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 44, 54, 0.3);
+}
+
+.btn-outline-primary {
+    background-color: transparent;
+    color: var(--btl-primary);
+    border: 2px solid var(--btl-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--btl-hover);
+    border-color: var(--btl-hover);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-lg {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+/* Badges et statuts */
+.badge {
+    border-radius: 6px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.badge.bg-info {
+    background-color: var(--btl-info) !important;
+}
+
+.badge.bg-success {
+    background-color: var(--btl-success) !important;
+}
+
+.badge.bg-warning {
+    background-color: var(--btl-warning) !important;
+    color: #000;
+}
+
+.badge.bg-danger {
+    background-color: var(--btl-danger) !important;
+}
+
+/* Radio buttons et checkboxes */
+.form-check {
+    padding-left: 1.5rem;
+}
+
+.form-check-input {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-left: -1.5rem;
+    border: 2px solid var(--btl-primary);
+}
+
+.form-check-input:checked {
+    background-color: var(--btl-primary);
+    border-color: var(--btl-primary);
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem rgba(2, 63, 45, 0.25);
+}
+
+.form-check-label {
+    color: var(--btl-primary);
+    font-weight: 500;
+    margin-left: 0.5rem;
+}
+
+/* Input groups */
+.input-group .btn {
+    border-left: none;
+}
+
+.input-group .form-control {
+    border-right: none;
+}
+
+.input-group .form-control:focus + .btn {
+    border-color: var(--btl-primary);
+}
+
+/* Messages d'erreur */
+.text-danger {
+    color: var(--btl-danger) !important;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: 0.25rem;
+}
+
+.text-muted {
+    color: var(--btl-gray) !important;
+    font-size: 0.875rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .form-section {
+        padding: 1rem;
+    }
+    
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.form-section {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Icônes */
+.fas {
+    margin-right: 0.5rem;
+}
+
+/* Textarea */
+textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Notifications (si utilisées) */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    z-index: 1000;
+    animation: slideIn 0.3s ease;
+}
+
+.notification.success {
+    background-color: var(--btl-success);
+}
+
+.notification.danger {
+    background-color: var(--btl-danger);
+}
+
+.notification.warning {
+    background-color: var(--btl-warning);
+    color: #000;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+/* Readonly inputs */
+.form-control[readonly] {
+    background-color: #f8f9fa;
+    border-color: #e9ecef;
+    color: var(--btl-gray);
+}
+
+/* Loading spinner */
+.fa-spin {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Hover effects pour les sections */
+.form-section:hover h4 {
+    color: var(--btl-hover);
+}
+
+/* Amélioration des boutons radio */
+.form-check-input[type="radio"] {
+    border-radius: 50%;
+}
+
+.form-check-input[type="radio"]:checked {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
+}
+
+/* Amélioration des selects */
+.form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23023f2d' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m1 6 7 7 7-7'/%3e%3c/svg%3e");
+}
+
+/* Amélioration des dates */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    color: var(--btl-primary);
+    opacity: 1;
+}
+
+/* Styles pour les petits écrans */
+@media (max-width: 576px) {
+    .form-section h4 {
+        font-size: 1.1rem;
+    }
+    
+    .card-header h2 {
+        font-size: 1.3rem;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Amélioration de l'accessibilité */
+.form-control:focus,
+.form-select:focus,
+.btn:focus {
+    outline: 2px solid var(--btl-primary);
+    outline-offset: 2px;
+}
+
+/* Styles pour les éléments désactivés */
+.form-control:disabled,
+.form-select:disabled,
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
